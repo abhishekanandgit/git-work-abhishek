@@ -1,0 +1,21 @@
+diff --git a/index.html b/index.html
+index 08eab1a..dc56eff 100644
+--- a/index.html
++++ b/index.html
+@@ -5,5 +5,5 @@
+   <link rel='stylesheet' href='style.css'>
+ </head>
+   <h1>Hello Git</h1>
+-</body>
++<p>Git is version control made easy.</p></body>
+ </html>
+diff --git a/style.css b/style.css
+index 85cc899..179e127 100644
+--- a/style.css
++++ b/style.css
+@@ -3,3 +3,5 @@ font-family: Arial, sans-serif;
+ background-color: #f0f0f0;
+ 
+ p { color: blue; }
++body { background-color: #e0f7fa: }
++h1 { color: #00796b: }

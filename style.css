@@ -1,7 +1,15 @@
 body {
-font-family: Arial, sans-serif;
-background-color: #f0f0f0;
+  background-color: #f0f0f0;
+}
 
-p { color: blue; }
-body { background-color: #e0f7fa: }
-h1 { color: #00796b: }
+h1 {
+  color: green;
+  font-family: Verdana;
+}
+
+p {
+  color: blue;
+  font-family: Verdana;
+}
+
+
